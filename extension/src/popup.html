@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ThreadVault</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="pop">
+    <header class="head">
+      <div class="brand">
+        <span class="logo">TV</span>
+        <div>
+          <h1>ThreadVault</h1>
+          <p id="page-meta">Checking active tab...</p>
+        </div>
+      </div>
+      <span class="badge" id="plan-badge">FREE</span>
+    </header>
+
+    <section class="card">
+      <div class="row-head">
+        <span>Quick Export (100% Local)</span>
+        <button id="toggle-drawer" class="link-btn">Open Outline</button>
+      </div>
+      <button class="btn primary" data-export="markdown">Export Clean Markdown (.md)</button>
+      <div class="grid">
+        <button class="btn" data-export="obsidian">Obsidian YAML <span class="pro-tag">PRO</span></button>
+        <button class="btn" data-export="pdf">Clean PDF <span class="pro-tag">PRO</span></button>
+        <button class="btn" data-export="json">JSON Archive <span class="pro-tag">PRO</span></button>
+        <button class="btn" data-export="notebooklm">NotebookLM <span class="pro-tag">PRO</span></button>
+      </div>
+      <div class="opts">
+        <label>PDF Theme
+          <select id="pdf-theme">
+            <option value="light">Crisp Light</option>
+            <option value="paper">Warm Paper</option>
+            <option value="mono">High-Contrast Mono</option>
+          </select>
+        </label>
+        <label>Obsidian Tags
+          <input id="obs-tags" type="text" value="ai-chat, notes" placeholder="ai-chat, research" />
+        </label>
+      </div>
+      <div id="status" class="status"></div>
+    </section>
+
+    <section class="card" id="license-card">
+      <div class="row-head">
+        <span>Lifetime Pro License</span>
+        <a id="upgrade-link" href="#" target="_blank" rel="noopener">Get Key ($14.99)</a>
+      </div>
+      <div class="lic-row">
+        <input id="license-input" type="text" placeholder="Paste Gumroad / Creem key..." />
+        <button id="activate-btn" class="btn small">Activate</button>
+      </div>
+      <div id="license-msg" class="lic-msg">Zero subscription · Verified locally · 30-day offline cache</div>
+    </section>
+  </main>
+  <script src="popup.bundle.js"></script>
+</body>
+</html>

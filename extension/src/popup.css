@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  width: 344px;
+  background: #0b1220;
+  color: #e2e8f0;
+  font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.pop { padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+.head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.brand { display: flex; align-items: center; gap: 9px; }
+.logo {
+  width: 32px; height: 32px; border-radius: 9px;
+  background: linear-gradient(135deg, #0f766e, #14b8a6);
+  color: #fff; font-weight: 800; font-size: 13px;
+  display: grid; place-items: center;
+}
+h1 { margin: 0; font-size: 15px; color: #fff; }
+#page-meta { margin: 1px 0 0; font-size: 11.5px; color: #94a3b8; }
+.badge {
+  font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 999px;
+  background: rgba(148,163,184,.16); color: #cbd5e1;
+}
+.badge.pro { background: rgba(250,204,21,.2); color: #fde047; }
+.card {
+  background: #111b2e; border: 1px solid rgba(148,163,184,.16);
+  border-radius: 11px; padding: 11px; display: flex; flex-direction: column; gap: 8px;
+}
+.row-head { display: flex; align-items: center; justify-content: space-between; font-size: 11.5px; font-weight: 600; color: #94a3b8; }
+.row-head a, .link-btn { color: #5eead4; background: none; border: 0; padding: 0; cursor: pointer; font-size: 11.5px; text-decoration: none; font-weight: 600; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.btn {
+  background: #1e293b; color: #f8fafc; border: 1px solid rgba(148,163,184,.2);
+  border-radius: 8px; padding: 8px 10px; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.btn:hover { border-color: #2dd4bf; }
+.btn.primary { background: #0f766e; border-color: #14b8a6; width: 100%; }
+.btn.primary:hover { background: #115e59; }
+.btn.small { padding: 7px 11px; white-space: nowrap; }
+.pro-tag { font-size: 9.5px; color: #fde047; margin-left: 3px; }
+.pro-active .pro-tag { display: none; }
+.opts { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; padding-top: 2px; }
+.opts label { display: flex; flex-direction: column; gap: 3px; font-size: 11px; color: #94a3b8; }
+.opts select, .opts input, .lic-row input {
+  background: #0b1220; color: #f8fafc; border: 1px solid rgba(148,163,184,.22);
+  border-radius: 7px; padding: 6px 8px; font-size: 12px; outline: none; width: 100%;
+}
+.lic-row { display: flex; gap: 6px; }
+.status { font-size: 11.5px; color: #5eead4; min-height: 15px; }
+.lic-msg { font-size: 11px; color: #94a3b8; }

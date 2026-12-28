@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ThreadVault — Local AI Chat Outline & Clean Exporter</title>
+  <meta name="description" content="Floating thread outline and 100% local Markdown, Obsidian YAML, clean vector PDF, JSON & NotebookLM exporter for ChatGPT, Claude, Gemini, DeepSeek & Perplexity. No subscriptions." />
+  <style>
+    :root { --bg:#070d19; --card:#10192b; --ink:#f8fafc; --mute:#94a3b8; --teal:#14b8a6; --mint:#5eead4; --gold:#fde047; --border:rgba(148,163,184,.18); }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+    a { color:var(--mint); text-decoration:none; }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 22px; }
+    nav { display:flex; align-items:center; justify-content:space-between; padding:20px 0; border-bottom:1px solid var(--border); }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:18px; color:#fff; }
+    .mark { width:34px; height:34px; border-radius:9px; background:linear-gradient(135deg,#0f766e,#14b8a6); display:grid; place-items:center; font-size:14px; }
+    .nav-links { display:flex; gap:20px; font-size:14px; }
+    .hero { padding:68px 0 46px; text-align:center; }
+    .pill { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--mint); background:rgba(20,184,166,.12); border:1px solid rgba(20,184,166,.35); padding:5px 12px; border-radius:999px; margin-bottom:18px; }
+    h1 { margin:0 auto 16px; max-width:780px; font-size:clamp(32px,5vw,52px); line-height:1.12; letter-spacing:-.02em; }
+    .sub { margin:0 auto 28px; max-width:650px; color:var(--mute); font-size:18px; }
+    .cta-row { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; }
+    .btn { display:inline-block; padding:12px 22px; border-radius:10px; font-weight:700; font-size:15px; border:1px solid var(--border); color:#fff; background:var(--card); cursor:pointer; }
+    .btn.primary { background:#0f766e; border-color:var(--teal); }
+    .btn.primary:hover { background:#115e59; }
+    .platforms { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin-top:26px; color:var(--mute); font-size:13.5px; }
+    .platforms span { background:rgba(148,163,184,.08); padding:5px 11px; border-radius:999px; border:1px solid var(--border); }
+    section { padding:44px 0; }
+    h2 { font-size:28px; margin:0 0 12px; }
+    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:22px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; }
+    .card h3 { margin:0 0 8px; font-size:18px; }
+    .card p { margin:0; color:var(--mute); font-size:14.5px; }
+    .demo-box { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; margin-top:20px; }
+    .demo-controls { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:14px; }
+    .demo-out { background:#060a14; border:1px solid var(--border); border-radius:10px; padding:16px; font:13px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace; color:#cbd5e1; white-space:pre-wrap; max-height:300px; overflow:auto; }
+    .pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:18px; margin-top:22px; }
+    .price-card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; display:flex; flex-direction:column; gap:14px; }
+    .price-card.featured { border-color:var(--teal); box-shadow:0 0 0 1px rgba(20,184,166,.3); }
+    .price { font-size:38px; font-weight:800; line-height:1; }
+    .price small { font-size:14px; color:var(--mute); font-weight:500; }
+    ul.check { margin:0; padding-left:18px; color:#cbd5e1; font-size:14.5px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    footer { border-top:1px solid var(--border); padding:28px 0 46px; color:var(--mute); font-size:13.5px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; }
+    .foot-links { display:flex; gap:18px; flex-wrap:wrap; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div class="brand"><span class="mark">TV</span><span>ThreadVault</span></div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#demo">Live Demo</a>
+        <a href="#pricing">Pricing</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <span class="pill">100% Local Processing · Zero Cloud Tracking · Zero Subscriptions</span>
+      <h1>Navigate long AI chats and export clean Markdown, Obsidian &amp; PDF in one click.</h1>
+      <p class="sub">Stop losing answers inside 80-turn AI threads or fighting broken browser Print-to-PDF cutoffs. ThreadVault runs strictly inside your browser with least-privilege permissions.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#pricing">Get Lifetime Pro — $14.99</a>
+        <a class="btn" href="https://github.com/michaelwuwar/ThreadVault" target="_blank" rel="noopener">View Extension &amp; Releases</a>
+      </div>
+      <div class="platforms">
+        <span>ChatGPT</span><span>Claude</span><span>Gemini</span><span>DeepSeek</span><span>Perplexity</span><span>NotebookLM</span>
+      </div>
+    </header>
+
+    <section id="features">
+      <h2>Built for power users tired of SaaS subscription bloat</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Floating Thread Outline</h3>
+          <p>Auto-indexes every prompt and reply in a Shadow DOM drawer. Search inside huge threads, jump straight to any turn, or copy a single answer cleanly.</p>
+        </div>
+        <div class="card">
+          <h3>Code, Tables &amp; LaTeX Intact</h3>
+          <p>Preserves fenced code languages, GitHub-flavored tables, and KaTeX math annotations while stripping "Copy code" buttons and UI clutter.</p>
+        </div>
+        <div class="card">
+          <h3>Obsidian &amp; Vector PDF Pro</h3>
+          <p>Cherry-pick only the turns worth keeping, inject Obsidian/Notion YAML frontmatter, or open a print-ready vector PDF where code blocks never clip.</p>
+        </div>
+        <div class="card">
+          <h3>NotebookLM Source Pack</h3>
+          <p>Bundle selected Q&amp;A turns into a clean structured plain-text source ready to drop straight into Google NotebookLM or a RAG knowledge base.</p>
+        </div>
+        <div class="card">
+          <h3>Strict Privacy by Design</h3>
+          <p>No <code>&lt;all_urls&gt;</code> permission. Your chats never leave your machine. The only outbound request is optional one-time license key verification.</p>
+        </div>
+        <div class="card">
+          <h3>One-Time Lifetime Key</h3>
+          <p>Core Markdown export and thread outline stay free forever. Unlock every Pro export format across all 6 AI platforms for one $14.99 payment.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <h2>Try the export engine right here</h2>
+      <p style="color:var(--mute);margin:0">Preview the exact output generated locally by ThreadVault from a multi-turn technical thread:</p>
+      <div class="demo-box">
+        <div class="demo-controls">
+          <button class="btn primary" onclick="showDemo('obsidian')">Obsidian Markdown + YAML</button>
+          <button class="btn" onclick="showDemo('notebooklm')">NotebookLM Source Pack</button>
+          <button class="btn" onclick="showDemo('json')">Structured JSON</button>
+        </div>
+        <pre class="demo-out" id="demo-out"></pre>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Simple, honest pricing</h2>
+      <div class="pricing">
+        <div class="price-card">
+          <h3>Free Forever</h3>
+          <div class="price">$0 <small>/ forever</small></div>
+          <ul class="check">
+            <li>Floating Thread Outline &amp; search on all 6 AI sites</li>
+            <li>One-click full thread Clean Markdown (<code>.md</code>) export</li>
+            <li>Single-turn Markdown copy button</li>
+            <li>100% local in-browser processing</li>
+          </ul>
+          <a class="btn" href="https://github.com/michaelwuwar/ThreadVault/releases" target="_blank" rel="noopener">Download Free Build</a>
+        </div>
+        <div class="price-card featured">
+          <h3>Lifetime Pro</h3>
+          <div class="price">$14.99 <small>one-time payment</small></div>
+          <ul class="check">
+            <li>Everything in Free Forever</li>
+            <li>Selective Turn Picking (skip retries &amp; filler)</li>
+            <li>Obsidian / Notion YAML Frontmatter export</li>
+            <li>Clean Vector Print / PDF view (3 themes, no code clipping)</li>
+            <li>Structured JSON &amp; NotebookLM Source Pack exports</li>
+            <li>All future v1.x updates &amp; 14-day no-questions refund</li>
+          </ul>
+          <a class="btn primary" href="mailto:warlinestudio@gmail.com?subject=ThreadVault%20Pro%20License">Buy Lifetime License ($14.99)</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2026 ThreadVault · Built by michaelwu · Support: <a href="mailto:warlinestudio@gmail.com">warlinestudio@gmail.com</a></div>
+      <div class="foot-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="refund.html">Refund Policy</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const SAMPLES = {
+      obsidian: `---\ntitle: "PostgreSQL Partial Index Strategy"\nsource: Claude\nurl: "https://claude.ai/chat/pg-partial-index"\nexported_at: "2026-12-28T03:00:00.000Z"\nturns: 2\ntags:\n  - ai-chat\n  - claude\n  - postgres\n---\n\n# PostgreSQL Partial Index Strategy\n> Source: **Claude** · Turns: 2\n\n## Prompt (#1)\n\nHow do I index only pending jobs without bloating the table?\n\n## Claude (#2)\n\nCreate a partial B-tree index targeting only active rows:\n\n\`\`\`sql\nCREATE INDEX CONCURRENTLY idx_jobs_pending\nON jobs (scheduled_at)\nWHERE status = 'pending';\n\`\`\`\n\n| Metric | Full Index | Partial Index |\n| --- | --- | --- |\n| Disk size | 420 MB | 8 MB |\n| Write overhead | High | Minimal |`,
+      notebooklm: `SOURCE TITLE: PostgreSQL Partial Index Strategy\nPLATFORM: Claude\nCAPTURED AT: 2026-12-28T03:00:00.000Z\nREFERENCE URL: https://claude.ai/chat/pg-partial-index\n\n================================================================\n\n[QUESTION 1]\nHow do I index only pending jobs without bloating the table?\n\n[ANSWER 2]\nCreate a partial B-tree index targeting only active rows:\n\n\`\`\`sql\nCREATE INDEX CONCURRENTLY idx_jobs_pending\nON jobs (scheduled_at)\nWHERE status = 'pending';\n\`\`\``,
+      json: JSON.stringify({
+        schema: "threadvault.export.v1",
+        title: "PostgreSQL Partial Index Strategy",
+        platform: { id: "claude", name: "Claude" },
+        turnCount: 2,
+        turns: [
+          { id: "turn-1", index: 1, role: "user", summary: "How do I index only pending jobs..." },
+          { id: "turn-2", index: 2, role: "assistant", summary: "Create a partial B-tree index..." }
+        ]
+      }, null, 2)
+    };
+    function showDemo(k) { document.getElementById("demo-out").textContent = SAMPLES[k]; }
+    showDemo("obsidian");
+  </script>
+</body>
+</html>
