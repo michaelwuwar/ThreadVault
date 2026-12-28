@@ -90,22 +90,22 @@ def make_promos():
     # Subtle accent bar
     d.rectangle([0, 0, W, 10], fill="#14b8a6")
     # Left copy column
-    d.rounded_rectangle([64, 72, 276, 110], radius=19, fill="#112a36", outline="#14b8a6", width=2)
-    d.text((88, 81), "100% LOCAL · ZERO CLOUD", fill="#5eead4", font=load_font(15, True))
+    d.rounded_rectangle([64, 72, 316, 110], radius=19, fill="#112a36", outline="#14b8a6", width=2)
+    d.text((84, 81), "100% LOCAL · ZERO CLOUD", fill="#5eead4", font=load_font(15, True))
     d.text((64, 136), "ThreadVault", fill="#ffffff", font=load_font(62, True))
     d.text((64, 214), "AI Chat Outline & Clean Exporter", fill="#94a3b8", font=load_font(28, False))
 
     bullets = [
-        "Works on ChatGPT, Claude, Gemini, DeepSeek, Perplexity & NotebookLM",
+        "ChatGPT, Claude, Gemini, DeepSeek, Perplexity & NotebookLM",
         "Floating Thread Outline with instant jump-to-prompt & search",
         "Clean Markdown (.md) with fenced code, tables & LaTeX math",
-        "Obsidian YAML frontmatter, Vector PDF (zero code cutoffs) & JSON",
-        "No subscriptions — Free forever core, $14.99 Lifetime Pro",
+        "Obsidian YAML frontmatter, Vector PDF (zero cutoffs) & JSON",
+        "No subscriptions — Free core, $14.99 one-time Lifetime Pro",
     ]
     y = 292
     for b in bullets:
         d.ellipse([66, y + 7, 78, y + 19], fill="#2dd4bf")
-        d.text((92, y), b, fill="#e2e8f0", font=load_font(20, False))
+        d.text((92, y), b, fill="#e2e8f0", font=load_font(19, False))
         y += 50
 
     # Right mock browser + ThreadVault drawer card
