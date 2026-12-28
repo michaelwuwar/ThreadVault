@@ -13,14 +13,14 @@ export const THREADVAULT_CONFIG = {
   supportEmail: "warlinestudio@gmail.com",
 
   // Primary checkout link opened when a free user clicks "Upgrade to Pro"
-  checkoutUrl: "https://michaelwuwar.github.io/ThreadVault/#pricing",
+  checkoutUrl: "https://warlinestudio.gumroad.com/l/threadvault-pro",
 
   // License verification provider: "gumroad" | "creem" | "both"
   licenseProvider: "both",
 
   gumroad: {
-    // Replace with your Gumroad product ID from Dashboard -> Product -> Content -> License key
-    productId: "REPLACE_WITH_GUMROAD_PRODUCT_ID",
+    // Live Gumroad product ID (verified from https://warlinestudio.gumroad.com/l/threadvault-pro)
+    productId: "aq9iVQlKOCu5uy5Meb9naQ==",
     productPermalink: "threadvault-pro",
     verifyEndpoint: "https://api.gumroad.com/v2/licenses/verify",
   },
